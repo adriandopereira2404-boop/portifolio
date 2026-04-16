@@ -1,30 +1,21 @@
 
 const projetos = [
   {
-    nome: "Sistema de Triagem Inteligente",
-    descricao: "Aplicação que auxilia na classificação de risco de pacientes usando regras automatizadas.",
+    nome: "Kadu Variedades",
+    descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
     link: "#"
   },
   {
-    nome: "Prontuário Eletrônico Simplificado",
+    nome: "Sistema de Registro Clínico",
     descricao: "Sistema web para registro rápido e organizado de informações clínicas.",
     link: "#"
   },
   {
-    nome: "App de Monitoramento de Pacientes",
-    descricao: "Plataforma para acompanhar sinais vitais e alertar equipes médicas em tempo real.",
+    nome: "Sistema de Vigilância de Sanitárias",
+    descricao: "Aplicação para monitoramento e controle de condições sanitárias em ambientes hospitalares.",
     link: "#"
   },
-  {
-    nome: "Agenda de Plantões",
-    descricao: "Sistema para organização de escalas de enfermagem de forma simples e eficiente.",
-    link: "#"
-  },
-  {
-    nome: "Controle de Medicamentos",
-    descricao: "Aplicação para gerenciar horários e dosagens de medicamentos dos pacientes.",
-    link: "#"
-  }
+
 ];
 
 const container = document.getElementById("lista-projetos");
