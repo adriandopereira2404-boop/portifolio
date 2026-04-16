@@ -1,7 +1,7 @@
 
 const projetos = [
   {
-    nome: "Kadu Variedades",
+    nome: "Katu Variedades",
     descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
     link: "#"
   },
